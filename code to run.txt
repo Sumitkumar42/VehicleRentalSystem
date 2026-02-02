@@ -1,0 +1,3 @@
+cd /d D:\C++\VehicleRentalSystem
+mvn clean install
+mvn spring-boot:run
